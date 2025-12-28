@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PT KETJE CREATIVE DIGITAL - Meta Ads Experts</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="PT KETJE CREATIVE DIGITAL - Leading Meta Ads agency in Jakarta. Expert Facebook and Instagram advertising services for business growth.">
+    <meta name="keywords" content="Meta Ads, Facebook Ads, Instagram Ads, Digital Marketing, Jakarta, PT KETJE CREATIVE DIGITAL">
+    <meta name="author" content="PT KETJE CREATIVE DIGITAL">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://ketjecreativedigital.info/">
+    <meta property="og:title" content="PT KETJE CREATIVE DIGITAL - Meta Ads Experts">
+    <meta property="og:description" content="Leading Meta Ads agency in Jakarta. Expert Facebook and Instagram advertising services for business growth.">
+    <meta property="og:image" content="https://ik.imagekit.io/xcl991/BG-Creative-1">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:site_name" content="PT KETJE CREATIVE DIGITAL">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://ketjecreativedigital.info/">
+    <meta property="twitter:title" content="PT KETJE CREATIVE DIGITAL - Meta Ads Experts">
+    <meta property="twitter:description" content="Leading Meta Ads agency in Jakarta. Expert Facebook and Instagram advertising services for business growth.">
+    <meta property="twitter:image" content="https://ik.imagekit.io/xcl991/BG-Creative-1">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-navy: #0a1628;
+            --primary-navy-light: #1a2d4a;
+            --primary-navy-lighter: #2a4d6a;
+            --accent-gold: #d4af37;
+            --accent-gold-light: #e8c547;
+            --text-light: #f8f9fa;
+            --text-gray: #adb5bd;
+            --text-dark: #212529;
+            --white: #ffffff;
+            --gradient-navy: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-navy-light) 100%);
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--white);
+        }
+
+        /* Typography */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .company-name {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            color: var(--accent-gold);
+            letter-spacing: 1px;
+        }
+
+        /* Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(10, 22, 40, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            color: var(--white);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-gold);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent-gold);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-image: url('https://ik.imagekit.io/xcl991/BG-Creative-1');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(135deg, rgba(10, 22, 40, 0.95) 0%, rgba(26, 45, 74, 0.9) 100%);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1000px;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: var(--accent-gold);
+            color: var(--primary-navy);
+            padding: 0.5rem 1.5rem;
+            border-radius: 30px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: var(--white);
+            margin-bottom: 1rem;
+            letter-spacing: -1px;
+        }
+
+        .hero h1 .highlight {
+            color: var(--accent-gold);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--text-gray);
+            margin-bottom: 2rem;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--accent-gold);
+            color: var(--primary-navy);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.6);
+        }
+
+        /* Stats Section */
+        .stats {
+            background: var(--primary-navy);
+            padding: 4rem 2rem;
+        }
+
+        .stats-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+
+        .stat-item h3 {
+            font-size: 3rem;
+            color: var(--accent-gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-item p {
+            color: var(--text-gray);
+            font-size: 1.1rem;
+        }
+
+        /* Services Section */
+        .services {
+            padding: 6rem 2rem;
+            background: var(--white);
+        }
+
+        .section-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--primary-navy);
+            margin-bottom: 1rem;
+        }
+
+        .section-header h2 span {
+            color: var(--accent-gold);
+        }
+
+        .section-header p {
+            color: #6c757d;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--white);
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-gold);
+            box-shadow: 0 10px 40px rgba(10, 22, 40, 0.15);
+        }
+
+        .service-icon {
+            width: 70px;
+            height: 70px;
+            background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-navy-light) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+            color: var(--accent-gold);
+        }
+
+        .service-card h3 {
+            font-size: 1.4rem;
+            color: var(--primary-navy);
+            margin-bottom: 1rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .service-card p {
+            color: #6c757d;
+            line-height: 1.7;
+        }
+
+        /* About Section */
+        .about {
+            padding: 6rem 2rem;
+            background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-navy-light) 100%);
+        }
+
+        .about-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 2.5rem;
+            color: var(--white);
+            margin-bottom: 1.5rem;
+        }
+
+        .about-text h2 span {
+            color: var(--accent-gold);
+        }
+
+        .about-text p {
+            color: var(--text-gray);
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+            line-height: 1.8;
+        }
+
+        .about-features {
+            list-style: none;
+            margin-top: 2rem;
+        }
+
+        .about-features li {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+
+        .about-features li::before {
+            content: '✓';
+            color: var(--accent-gold);
+            font-weight: 700;
+        }
+
+        .about-image {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+        }
+
+        .company-highlight {
+            background: rgba(212, 175, 55, 0.1);
+            border-left: 4px solid var(--accent-gold);
+            padding: 1.5rem;
+            margin-top: 2rem;
+            border-radius: 0 10px 10px 0;
+        }
+
+        .company-highlight h4 {
+            color: var(--accent-gold);
+            margin-bottom: 0.5rem;
+        }
+
+        .company-highlight p {
+            color: var(--text-light);
+            margin: 0;
+        }
+
+        /* Contact Section */
+        .contact {
+            padding: 6rem 2rem;
+            background: var(--white);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .contact-card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .contact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary-navy) 0%, var(--primary-navy-light) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 1.5rem;
+            font-size: 1.5rem;
+            color: var(--accent-gold);
+        }
+
+        .contact-card h3 {
+            color: var(--primary-navy);
+            margin-bottom: 0.5rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .contact-card p {
+            color: #6c757d;
+        }
+
+        .contact-card a {
+            color: var(--primary-navy-lighter);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-card a:hover {
+            color: var(--accent-gold);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-navy);
+            color: var(--text-light);
+            padding: 4rem 2rem 1.5rem;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-section h4 {
+            color: var(--accent-gold);
+            margin-bottom: 1.5rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .footer-section p {
+            color: var(--text-gray);
+            line-height: 1.7;
+            margin-bottom: 1rem;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer-links a {
+            color: var(--text-gray);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent-gold);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 1.5rem;
+            text-align: center;
+            color: var(--text-gray);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <span class="company-name">PT KETJE CREATIVE DIGITAL</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="privacy.html">Privacy</a></li>
+                <li><a href="terms.html">Terms</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-badge">Leading Meta Ads Agency</span>
+            <h1>
+                <span class="highlight">PT KETJE CREATIVE DIGITAL</span><br>
+                Your Meta Ads Partner
+            </h1>
+            <p>Kami adalah agensi digital marketing terkemuka di Jakarta, spesialis dalam Meta Ads untuk membantu bisnis Anda berkembang melalui strategi periklanan yang efektif.</p>
+            <a href="#contact" class="cta-button">Hubungi Kami Sekarang</a>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats">
+        <div class="stats-container">
+            <div class="stat-item">
+                <h3>500+</h3>
+                <p>Klien Puas</p>
+            </div>
+            <div class="stat-item">
+                <h3>10M+</h3>
+                <p>Ad Spend Dikelola</p>
+            </div>
+            <div class="stat-item">
+                <h3>300%</h3>
+                <p>Average ROAS</p>
+            </div>
+            <div class="stat-item">
+                <h3>5+</h3>
+                <p>Tahun Pengalaman</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Layanan <span>Meta Ads</span> Kami</h2>
+                <p>Solusi lengkap periklanan digital untuk maksimalkan ROI bisnis Anda</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">📱</div>
+                    <h3>Facebook Ads</h3>
+                    <p>Strategi periklanan Facebook yang terukur dengan target audiens yang tepat untuk meningkatkan konversi dan penjualan bisnis Anda.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📸</div>
+                    <h3>Instagram Ads</h3>
+                    <p>Kampanye Instagram yang menarik secara visual untuk membangun brand awareness dan engagement dengan audiens Anda.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎯</div>
+                    <h3>Audience Targeting</h3>
+                    <p>Precise audience targeting berdasarkan demografi, interests, dan behavior untuk mencapai potensial pelanggan yang tepat.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>Analytics & Reporting</h3>
+                    <p>Laporan detail dan analisis mendalam tentang performa kampanye untuk optimalisasi yang berkelanjutan.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Creative Design</h3>
+                    <p>Desain iklan yang menarik dan profesional yang memaksimalkan click-through rate dan engagement.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚀</div>
+                    <h3>Campaign Optimization</h3>
+                    <p>Optimasi kampanye berkelanjutan untuk meningkatkan ROAS dan mengurangi cost per acquisition.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>Mengapa Memilih <span>PT KETJE CREATIVE DIGITAL?</span></h2>
+                <p>PT KETJE CREATIVE DIGITAL adalah agensi Meta Ads terpercaya yang berdedikasi untuk membantu bisnis di seluruh Indonesia mencapai pertumbuhan melalui strategi periklanan digital yang efektif.</p>
+                <p>Dengan tim ahli yang berpengalaman dalam mengelola berbagai jenis kampanye Meta Ads, kami memahami nuansa dan strategi yang diperlukan untuk sukses di platform Facebook dan Instagram.</p>
+                <ul class="about-features">
+                    <li>Strategi berbasis data dan analisis mendalam</li>
+                    <li>Tim bersertifikasi Meta Blueprint</li>
+                    <li>Proses transparan dan komunikasi terbuka</li>
+                    <li>Fokus pada ROI dan hasil nyata</li>
+                    <li>Dukungan pelanggan yang responsif</li>
+                </ul>
+                <div class="company-highlight">
+                    <h4>PT KETJE CREATIVE DIGITAL</h4>
+                    <p>Partner terpercaya untuk kesuksesan Meta Ads bisnis Anda</p>
+                </div>
+            </div>
+            <div class="about-image">
+                <h3 style="color: var(--white); margin-bottom: 1.5rem;">Keunggulan Kami</h3>
+                <div style="color: var(--text-gray); line-height: 1.8;">
+                    <p style="margin-bottom: 1rem;">🎯 Targeting Precision</p>
+                    <p style="margin-bottom: 1rem;">📈 Data-Driven Approach</p>
+                    <p style="margin-bottom: 1rem;">💡 Creative Excellence</p>
+                    <p style="margin-bottom: 1rem;">⚡ Fast Results</p>
+                    <p style="margin-bottom: 1rem;">🔒 Transparent Reporting</p>
+                    <p>🌟 Proven Track Record</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <h2>Hubungi <span>Kami</span></h2>
+                <p>Siap untuk meningkatkan performa Meta Ads bisnis Anda? Hubungi PT KETJE CREATIVE DIGITAL sekarang</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">📍</div>
+                    <h3>Alamat</h3>
+                    <p>Jl. Cikini IV No.10 3A, RT.15/RW.5, Cikini, Menteng, Jakarta Pusat, DKI Jakarta 10330</p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">📞</div>
+                    <h3>Telepon</h3>
+                    <p><a href="tel:083827148952">+62 838 2714 8952</a></p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">✉️</div>
+                    <h3>Email</h3>
+                    <p><a href="mailto:admin@ketjecreativedigital.info">admin@ketjecreativedigital.info</a></p>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">⏰</div>
+                    <h3>Jam Operasional</h3>
+                    <p>Senin - Jumat: 09:00 - 18:00<br>Sabtu: 09:00 - 14:00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h4>PT KETJE CREATIVE DIGITAL</h4>
+                <p>Agensi Meta Ads terkemuka di Jakarta, siap membantu bisnis Anda berkembang melalui strategi periklanan digital yang efektif dan terukur.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Layanan</h4>
+                <ul class="footer-links">
+                    <li><a href="#services">Facebook Ads</a></li>
+                    <li><a href="#services">Instagram Ads</a></li>
+                    <li><a href="#services">Audience Targeting</a></li>
+                    <li><a href="#services">Analytics & Reporting</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>NIB</h4>
+                <p>NOMOR INDUK BERUSAHA: 2305240053379</p>
+                <p>Berlaku di seluruh wilayah Republik Indonesia</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 PT KETJE CREATIVE DIGITAL. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
